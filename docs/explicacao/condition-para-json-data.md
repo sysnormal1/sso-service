@@ -14,6 +14,8 @@ Leia antes de mexer na edição de `resource_permissions`, no back ou no front.
 > **Documento temporário.** Válido até a decisão ser fechada e o `report-service` passar a ler `json_data`.
 > Depois disso, o que sobrevive é o ADR da decisão e a página de contrato do SSO; este arquivo é apagado.
 
+> **Desatualizado em 2026-12-02.** O `report-service`, o `winthor-integration-service` e o `server-service` já leem `json_data`. A gramática atual está no [contrato de SSO](../../../../../../docs/contratos/sso.md#a-gramática-do-json_data-da-concessão), e o `sso-front` mostra um resumo dela no botão de ajuda do campo.
+
 ## O que está acontecendo
 
 O `report-service` consome `resource_permissions` para restringir linhas nos relatórios: lê a `condition` da concessão que alcança o agente e mescla o texto como predicado na consulta que está montando.
